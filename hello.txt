@@ -1,2 +1,4 @@
 Welcome to git
 Learning Git basics
+This line is from Conflict branch.
+This line is from Main branch.
